@@ -1,0 +1,389 @@
+@font-face {
+    font-family: 'Jetbrains Mono';
+    src: url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+}
+
+@font-face {
+    font-family: 'Nulshock Bd';
+    src: url("/style/Nulshock-Bd.otf") format("opentype");
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    padding: 0;
+}
+
+.container {
+    background-color: #FFFAEA;
+    display:grid;
+    grid-template-columns: 1fr repeat(4, 4fr) 1fr;
+    grid-template-rows: 80px 80px 320px repeat(5, 80px);
+    grid-template-areas: 
+            "left1 ja ja ja ja right1"
+            ". img1 hollow eternal img2 ."
+            ". hollternal hollternal hollternal hollternal ."
+            ". text text void1 text2 ."
+            ". text text img3 void2 ."
+            ". img4 void3 img3 void2 ."
+            ". void4 text3 img3 void5 ."
+            ". footerleft footerleft footerright footerright .";
+}
+
+.ja {
+    grid-area: ja;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #FFFAEA;
+    align-content: end;
+    padding-bottom:5px;
+}
+
+.ja img {
+    width: 95px;
+}
+
+.left1 {
+    grid-area: left1;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #FFFAEA;
+}
+
+.right1 {
+    grid-area: right1;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #FFFAEA;
+}
+
+.content {
+    width: 100%;
+    height: 80px;
+    overflow: hidden;
+}
+
+.content p {
+    margin: 0px;
+}
+
+.content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.img1 {
+    grid-area: img1;
+    border-left: 1px solid #000;
+}
+
+.hollow {
+    grid-area: hollow;
+    border-left: 1px solid #000;
+    margin: 0px;
+}
+
+.hollow p {
+    padding-left: 5px;
+    margin: 0px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+    font-size: clamp(12px, 1vw, 16px);
+}
+
+.eternal {
+    grid-area: eternal;
+    border-left: 1px solid #000;
+    margin: 0px;
+    justify-items: end;
+    align-content: end;
+}
+
+.eternal p {
+    padding-right: 5px;
+    margin: 0px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+    font-size: clamp(12px, 1vw, 16px);
+}
+
+.img2 {
+    grid-area: img2;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    margin: 0px;
+}
+
+.left2 {
+    display: block;
+    margin: 0px;
+}
+
+.left2 .rectangle {
+    margin: 0px;
+    position: absolute;
+    justify-self: end;
+    z-index: 1;
+}
+
+.left2 .rectangle img {
+    height: 52px;
+}
+
+.left2 .ellipse {
+    margin: 0px;
+    height: 52px;
+    width: 52px;
+    position: absolute;
+    justify-content: end;
+    z-index: 2;
+
+}
+
+.left2 .ellipse img {
+    height: 32px;
+}
+
+.tablet-break {
+    display: none;
+}
+
+.mobile-break {
+    display: none;
+}
+
+.hollternal {
+    grid-area: hollternal;
+    border: 1px solid #000;
+    margin: 0px;
+    align-content: center;
+}
+
+.hollternal h1 {
+    margin: 0px;
+    justify-self: center;
+    font-family: 'Nulshock Bd', sans-serif;
+    font-size: 112px;
+    letter-spacing: 8%;
+}
+
+.text {
+    grid-area: text;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    height: 160px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+    font-size: clamp(16px, 1vw, 24px);
+}
+
+.text p {
+    margin: 0px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+.void1 {
+    grid-area: void1;
+    border-bottom: 1px solid #000;
+    border-left: 1px solid #000;
+    margin: 0px;
+}
+
+.text2 {
+    grid-area: text2;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    justify-items: end;
+    align-content: end;
+}
+.text2 p {
+    margin: 0px;
+    padding-right: 5px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+    font-size: clamp(12px, 1vw, 16px);
+}
+
+.img3 {
+    grid-area: img3;
+    border-left: 1px solid #000;
+    margin: 0px;
+    height: 240px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.img3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.void2 {
+    grid-area: void2;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+}
+
+.img4 {
+    grid-area: img4;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+}
+
+.void3 {
+    grid-area: void3;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+}
+
+.void4 {
+    grid-area: void4;
+    border-left: 1px solid #000;
+    margin: 0px;
+}
+
+.text3 {
+    grid-area: text3;
+    border-left: 1px solid #000;
+    margin: 0px;
+    align-content: end;
+}
+
+.text3 p {
+    margin: 0px;
+    padding-left: 5px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+    font-size: clamp(12px, 1vw, 16px);
+}
+
+.void5 {
+    grid-area: void5;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    margin: 0px;
+}
+
+.footerleft {
+    grid-area: footerleft;
+    border-left: 1px solid #000;
+    border-top: 1px solid #000;
+    margin: 0px;
+}
+
+.footerright {
+    grid-area: footerright;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    border-top: 1px solid #000;
+    margin: 0px;
+}
+
+/* TABLET */
+@media (max-width: 1199px) {
+    .container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+              "ja ja ja ja"
+              "img1 hollow eternal img2"
+              "hollternal hollternal hollternal hollternal"
+              "text text void1 text2"
+              "text text img3 void2"
+              "img4 void3 img3 void2"
+              "void4 text3 img3 void5"
+              "footerleft footerleft footerright footerright";
+    }
+
+    .ja img {
+        padding-left: 20px;
+    }
+
+    .hollternal h1 {
+        font-size: 112px;
+        line-height: 0.85;
+    }  
+
+    .tablet-break {
+        display: block;
+    }
+
+    .side {
+        display: none;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+    .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "ja ja"
+            "img1 hollow"
+            "hollternal hollternal"
+            "text text"
+            "text text"
+            "img4 void3"
+            "void4 text3"
+            "footerleft footerright";
+    }
+
+    .ja img {
+        padding-left: 20px;
+    }
+
+    .hollow {
+        border-right: 1px solid #000;
+    }
+
+    .hollternal h1 {
+        font-size: 80px;
+    }
+
+    .mobile-break {
+        display: block;
+    }
+
+    .text {
+        border-right: 1px solid #000;
+    }
+
+    .void3 {
+        border-right: 1px solid #000;
+    }
+
+    .text3 {
+        border-right: 1px solid #000;
+    }
+
+    .col-4,
+    .col-5 {
+      display: none;
+    }
+}

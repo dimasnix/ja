@@ -1,0 +1,194 @@
+@font-face {
+    font-family: 'Jetbrains Mono';
+    src: url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+}
+
+@font-face {
+    font-family: 'Nulshock Bd';
+    src: url("/style/Nulshock-Bd.otf") format("opentype");
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: #FFFAEA;
+    display:grid;
+    grid-template-columns: 80px repeat(4,320px) 80px;
+    grid-template-rows: 80px 80px 320px 80px 80px 80px 80px 80px;
+    grid-template-areas: 
+            "ja ja ja ja ja ja"
+            ". img1 hollow eternal img2 ."
+            ". hollternal hollternal hollternal hollternal ."
+            ". text text void1 text2 ."
+            ". text text img3 void2 ."
+            ". img4 void3 img3 void2 ."
+            ". void4 text3 img3 void5 ."
+            ". footerleft footerleft footerright footerright .";
+}
+
+#ja {
+    grid-area: ja;
+    padding-left: 80px;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #FFFAEA;
+    padding-top: 16px;
+    font-family: 'Nulshock Bd', sans-serif;
+    font-size: 48px;
+}
+
+#img1 {
+    grid-area: img1;
+    border-left: 1px solid #000;
+    margin: 0px;
+    height: 80px;
+}
+
+#hollow {
+    grid-area: hollow;
+    border-left: 1px solid #000;
+    margin: 0px;
+    padding-top: 5px;
+    padding-left: 5px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+}
+
+#eternal {
+    grid-area: eternal;
+    border-left: 1px solid #000;
+    margin: 0px;
+    padding-top: 55px;
+    padding-left: 245px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+}
+
+#img2 {
+    grid-area: img2;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    margin: 0px;
+    height: 80px;
+}
+
+#hollternal {
+    grid-area: hollternal;
+    border: 1px solid #000;
+    margin: 0px;
+    align-content: center;
+}
+
+#hollternal h1 {
+    margin: 0px;
+    justify-self: center;
+    font-family: 'Nulshock Bd', sans-serif;
+    font-size: 128px;
+    letter-spacing: 8%;
+}
+
+#text {
+    grid-area: text;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+#void1 {
+    grid-area: void1;
+    border-bottom: 1px solid #000;
+    border-left: 1px solid #000;
+    margin: 0px;
+}
+
+#text2 {
+    grid-area: text2;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    padding-top: 55px;
+    padding-left: 200px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+}
+
+#img3 {
+    grid-area: img3;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    width: 320px;
+    height:240px;
+}
+
+#void2 {
+    grid-area: void2;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+}
+
+#img4 {
+    grid-area: img4;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+    height: 79px;
+}
+
+#void3 {
+    grid-area: void3;
+    border-left: 1px solid #000;
+    border-bottom: 1px solid #000;
+    margin: 0px;
+}
+
+#void4 {
+    grid-area: void4;
+    border-left: 1px solid #000;
+    margin: 0px;
+}
+
+#text3 {
+    grid-area: text3;
+    border-left: 1px solid #000;
+    margin: 0px;
+    padding-top: 55px;
+    padding-left: 5px;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: bold;
+}
+
+#void5 {
+    grid-area: void5;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    margin: 0px;
+}
+
+#footerleft {
+    grid-area: footerleft;
+    border-left: 1px solid #000;
+    border-top: 1px solid #000;
+    margin: 0px;
+}
+
+#footerright {
+    grid-area: footerright;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    border-top: 1px solid #000;
+    margin: 0px;
+}
